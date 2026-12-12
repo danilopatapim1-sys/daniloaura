@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "danilo",
+  "version": "${version}",
+  "name": "Danilo Client",
+  "description": "Barras de status (estilo All HUD Bars), HUD de PvP, cosmeticos, editor de HUD e seletor de cores. Right Shift abre o menu.",
+  "authors": ["Danilo"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.danilo.client.DaniloClient"]
+  },
+  "mixins": ["danilo.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
